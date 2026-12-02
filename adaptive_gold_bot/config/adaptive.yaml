@@ -1,0 +1,27 @@
+# PHASE 5 - adaptive engine configuration (fixed 2026-12-02, before any Phase 5 test).
+# Only strategies that survived Phase 4 are enabled. Others stay in the code, disabled.
+strategies:
+  C_trend_pullback:
+    enabled: true
+    priority: 1
+    # Phase 4 regime samples were too small (19-38 trades each) to justify restricting C,
+    # so every regime is allowed; the regime is logged for later analysis.
+    regimes: [TRENDING, RANGING, HIGH_VOLATILITY, LOW_VOLATILITY, UNCERTAIN]
+  A_trend_following:    {enabled: false, priority: 9, regimes: [TRENDING]}
+  B_breakout:           {enabled: false, priority: 9, regimes: [TRENDING, HIGH_VOLATILITY]}
+  D_mean_reversion:     {enabled: false, priority: 9, regimes: [RANGING, LOW_VOLATILITY]}
+  E_session_breakout:   {enabled: false, priority: 9, regimes: [TRENDING, HIGH_VOLATILITY]}
+  F_liquidity_sweep:    {enabled: false, priority: 9, regimes: [RANGING, UNCERTAIN]}
+  G_volatility_squeeze: {enabled: false, priority: 9, regimes: [LOW_VOLATILITY]}
+  H_macro_filter:       {enabled: false, priority: 9, regimes: [TRENDING]}
+
+filters:
+  max_spread_usd: 1.00          # ~2.5x the M5 median spread (0.40)
+  blocked_ny_minutes: [[990, 1110]]   # NY 16:30-18:30: rollover / thin liquidity
+  max_drawdown_pct: 10.0        # lock new entries after a 10% drop from the equity peak
+  emergency_stop_file: EMERGENCY_STOP   # if this file exists in the project root: no new entries
+
+paper:
+  equity_usd: 10000             # notional equity used for paper position sizing
+  risk_pct: 0.5
+  poll_seconds: 30

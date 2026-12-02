@@ -1,0 +1,110 @@
+{
+  "rr1": {
+    "unfiltered": {
+      "IS_2014_2020": {
+        "trades": 10977,
+        "per_week": 30.07,
+        "win_pct": 47.3,
+        "exp_r": -0.079,
+        "t": -9.33,
+        "months_pos_pct": 22.6,
+        "200usd_at_1pct_risk": 0,
+        "lowest": 0,
+        "max_dd_pct": 100.0,
+        "max_open_seen": 5
+      },
+      "OOS_2021_2026": {
+        "trades": 9628,
+        "per_week": 31.23,
+        "win_pct": 47.2,
+        "exp_r": -0.075,
+        "t": -8.27,
+        "months_pos_pct": 19.4,
+        "200usd_at_1pct_risk": 0,
+        "lowest": 0,
+        "max_dd_pct": 100.0,
+        "max_open_seen": 5
+      }
+    },
+    "filtered": {
+      "IS_2014_2020": {
+        "trades": 3867,
+        "per_week": 10.6,
+        "win_pct": 51.8,
+        "exp_r": 0.021,
+        "t": 1.62,
+        "months_pos_pct": 63.1,
+        "200usd_at_1pct_risk": 393,
+        "lowest": 191,
+        "max_dd_pct": 39.9,
+        "max_open_seen": 5
+      },
+      "OOS_2021_2026": {
+        "trades": 3803,
+        "per_week": 12.34,
+        "win_pct": 48.8,
+        "exp_r": -0.02,
+        "t": -1.55,
+        "months_pos_pct": 44.4,
+        "200usd_at_1pct_risk": 83,
+        "lowest": 47,
+        "max_dd_pct": 79.8,
+        "max_open_seen": 5
+      }
+    }
+  },
+  "rr2": {
+    "unfiltered": {
+      "IS_2014_2020": {
+        "trades": 10422,
+        "per_week": 28.55,
+        "win_pct": 40.8,
+        "exp_r": -0.067,
+        "t": -6.22,
+        "months_pos_pct": 25.0,
+        "200usd_at_1pct_risk": 0,
+        "lowest": 0,
+        "max_dd_pct": 100.0,
+        "max_open_seen": 5
+      },
+      "OOS_2021_2026": {
+        "trades": 9108,
+        "per_week": 29.54,
+        "win_pct": 41.1,
+        "exp_r": -0.054,
+        "t": -4.66,
+        "months_pos_pct": 34.7,
+        "200usd_at_1pct_risk": 1,
+        "lowest": 1,
+        "max_dd_pct": 99.7,
+        "max_open_seen": 5
+      }
+    },
+    "filtered": {
+      "IS_2014_2020": {
+        "trades": 3843,
+        "per_week": 10.53,
+        "win_pct": 49.0,
+        "exp_r": 0.037,
+        "t": 2.5,
+        "months_pos_pct": 63.1,
+        "200usd_at_1pct_risk": 711,
+        "lowest": 196,
+        "max_dd_pct": 51.3,
+        "max_open_seen": 5
+      },
+      "OOS_2021_2026": {
+        "trades": 3718,
+        "per_week": 12.06,
+        "win_pct": 45.7,
+        "exp_r": -0.006,
+        "t": -0.4,
+        "months_pos_pct": 50.0,
+        "200usd_at_1pct_risk": 137,
+        "lowest": 64,
+        "max_dd_pct": 77.4,
+        "max_open_seen": 5
+      }
+    }
+  }
+}

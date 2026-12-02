@@ -1,0 +1,265 @@
+{
+  "passed": false,
+  "checks": {
+    "oos_trades": false,
+    "oos_pf": false,
+    "oos_expectancy": false,
+    "oos_dd": false,
+    "is_positive": false,
+    "robustness": false
+  },
+  "gate": {
+    "min_trades": 30,
+    "min_pf": 1.25,
+    "min_expectancy_r": 0.15,
+    "max_dd_r": 10.0,
+    "min_robust_share": 0.6
+  },
+  "params": {
+    "killzones": [
+      [
+        "Londra",
+        120,
+        300
+      ],
+      [
+        "NY AM",
+        420,
+        600
+      ]
+    ],
+    "sweep_lead_min": 30,
+    "levels": "session+swing",
+    "bias": "h1_ema",
+    "mss_window": 18,
+    "disp_atr_mult": 0.5,
+    "fvg_min_atr": 0.15,
+    "entry": "top",
+    "sl_buffer_atr": 0.1,
+    "min_risk_atr": 0.5,
+    "max_risk_atr": 4.0,
+    "rr": 3.0,
+    "expiry_bars": 12,
+    "max_hold_bars": 96,
+    "swing_lookback": 48,
+    "be_at_r": 0.0,
+    "partial_at_r": 0.0,
+    "partial_frac": 0.5
+  },
+  "in_sample": {
+    "from": "2025-08-04 02:30:00",
+    "to": "2026-05-22 08:20:00",
+    "trades": 54,
+    "win_rate": 27.8,
+    "expectancy_r": -0.012,
+    "total_r": -0.67,
+    "profit_factor": 0.98,
+    "max_dd_r": 11.17,
+    "per_month": 5.6
+  },
+  "out_of_sample": {
+    "from": "2026-05-22 08:25:00",
+    "to": "2026-12-01 20:25:00",
+    "trades": 28,
+    "win_rate": 25.0,
+    "expectancy_r": -0.022,
+    "total_r": -0.63,
+    "profit_factor": 0.97,
+    "max_dd_r": 14.65,
+    "per_month": 4.4
+  },
+  "robust_share": 0.0,
+  "top_k": [
+    {
+      "params": {
+        "bias": "h1_ema",
+        "rr": 3.0,
+        "entry": "top",
+        "levels": "session+swing",
+        "killzones": [
+          [
+            "Londra",
+            120,
+            300
+          ],
+          [
+            "NY AM",
+            420,
+            600
+          ]
+        ]
+      },
+      "is": {
+        "trades": 54,
+        "win_rate": 27.8,
+        "expectancy_r": -0.012,
+        "total_r": -0.67,
+        "profit_factor": 0.98,
+        "max_dd_r": 11.17,
+        "per_month": 5.6
+      },
+      "oos": {
+        "trades": 28,
+        "win_rate": 25.0,
+        "expectancy_r": -0.022,
+        "total_r": -0.63,
+        "profit_factor": 0.97,
+        "max_dd_r": 14.65,
+        "per_month": 4.4
+      }
+    },
+    {
+      "params": {
+        "bias": "h1_ema",
+        "rr": 2.0,
+        "entry": "top",
+        "levels": "session+swing",
+        "killzones": [
+          [
+            "Londra",
+            120,
+            300
+          ],
+          [
+            "NY AM",
+            420,
+            600
+          ]
+        ]
+      },
+      "is": {
+        "trades": 52,
+        "win_rate": 32.7,
+        "expectancy_r": -0.028,
+        "total_r": -1.48,
+        "profit_factor": 0.96,
+        "max_dd_r": 7.17,
+        "per_month": 5.4
+      },
+      "oos": {
+        "trades": 28,
+        "win_rate": 32.1,
+        "expectancy_r": -0.036,
+        "total_r": -1.0,
+        "profit_factor": 0.95,
+        "max_dd_r": 12.0,
+        "per_month": 4.4
+      }
+    },
+    {
+      "params": {
+        "bias": "pd_range",
+        "rr": 3.0,
+        "entry": "top",
+        "levels": "session+swing",
+        "killzones": [
+          [
+            "Londra",
+            120,
+            300
+          ],
+          [
+            "NY AM",
+            420,
+            600
+          ]
+        ]
+      },
+      "is": {
+        "trades": 59,
+        "win_rate": 23.7,
+        "expectancy_r": -0.131,
+        "total_r": -7.71,
+        "profit_factor": 0.83,
+        "max_dd_r": 18.0,
+        "per_month": 6.2
+      },
+      "oos": {
+        "trades": 33,
+        "win_rate": 18.2,
+        "expectancy_r": -0.292,
+        "total_r": -9.63,
+        "profit_factor": 0.62,
+        "max_dd_r": 15.65,
+        "per_month": 5.2
+      }
+    },
+    {
+      "params": {
+        "bias": "h1_ema",
+        "rr": 2.0,
+        "entry": "ce",
+        "levels": "session+swing",
+        "killzones": [
+          [
+            "Londra",
+            120,
+            300
+          ],
+          [
+            "NY AM",
+            420,
+            600
+          ]
+        ]
+      },
+      "is": {
+        "trades": 51,
+        "win_rate": 29.4,
+        "expectancy_r": -0.134,
+        "total_r": -6.83,
+        "profit_factor": 0.81,
+        "max_dd_r": 13.0,
+        "per_month": 5.3
+      },
+      "oos": {
+        "trades": 28,
+        "win_rate": 28.6,
+        "expectancy_r": -0.143,
+        "total_r": -4.0,
+        "profit_factor": 0.8,
+        "max_dd_r": 14.0,
+        "per_month": 4.4
+      }
+    },
+    {
+      "params": {
+        "bias": "pd_range",
+        "rr": 2.0,
+        "entry": "top",
+        "levels": "session+swing",
+        "killzones": [
+          [
+            "Londra",
+            120,
+            300
+          ],
+          [
+            "NY AM",
+            420,
+            600
+          ]
+        ]
+      },
+      "is": {
+        "trades": 56,
+        "win_rate": 26.8,
+        "expectancy_r": -0.201,
+        "total_r": -11.26,
+        "profit_factor": 0.73,
+        "max_dd_r": 14.0,
+        "per_month": 5.9
+      },
+      "oos": {
+        "trades": 33,
+        "win_rate": 24.2,
+        "expectancy_r": -0.273,
+        "total_r": -9.0,
+        "profit_factor": 0.64,
+        "max_dd_r": 14.0,
+        "per_month": 5.2
+      }
+    }
+  ],
+  "grid_size": 48
+}

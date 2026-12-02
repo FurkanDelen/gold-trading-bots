@@ -1,0 +1,28 @@
+# ALLOW-LIST: everything in this folder is ignored except the trading bots below.
+/*
+!/.gitignore
+!/README.md
+!/.env.example
+!/start_ict_forward_test.bat
+!/ict_signal_bot/
+!/adaptive_gold_bot/
+!/core/
+/core/*
+!/core/__init__.py
+!/core/telegram_notifier.py
+!/core/logger.py
+!/core/jarvis_paths.py
+
+# never commit secrets, runtime state, logs or market data
+.env
+*.env
+__pycache__/
+*.pyc
+.pytest_cache/
+*.db
+*.log
+ict_signal_bot/data/
+ict_signal_bot/state/
+adaptive_gold_bot/data/historical_data/
+adaptive_gold_bot/logs/
+adaptive_gold_bot/EMERGENCY_STOP

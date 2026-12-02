@@ -1,0 +1,104 @@
+# Strategy parameters (Phase 2 defaults - chosen from common practice, NOT optimised).
+# Any tuning in later phases happens on the training period only.
+
+A_trend_following:
+  timeframe: H1
+  ema_fast: 50
+  ema_slow: 200
+  adx_period: 14
+  adx_min: 25
+  breakout_lookback: 20     # close above the 20-bar high confirms momentum
+  atr_period: 14
+  stop_atr: 2.0
+  rr: 2.0
+  max_hold_bars: 240        # 10 trading days
+
+B_breakout:
+  timeframe: H1
+  atr_period: 14
+  min_close_beyond_atr: 0.10   # close must clear the level by 0.1 ATR (false-break filter)
+  min_bar_range_atr: 0.5       # breakout candle must be a real move
+  max_bar_range_atr: 3.0       # skip news spikes
+  retest: false                # optional: wait for a retest limit at the level
+  retest_expiry_bars: 6
+  stop_atr: 1.0                # stop below the level by 1 ATR
+  rr: 2.0
+  max_hold_bars: 48
+
+C_trend_pullback:
+  timeframe: M5
+  h4_ema_fast: 50
+  h4_ema_slow: 200
+  h1_ema: 50
+  m15_rsi: 14
+  m15_rsi_pullback: 40         # long: M15 RSI dipped below 40 recently (short: above 60)
+  m15_lookback_bars: 4
+  m5_ema: 20                   # M5 close crossing back over EMA20 confirms
+  max_extension_atr_h1: 2.0    # skip if price is > 2 H1-ATR away from H1 EMA50
+  swing_lookback_m15: 8
+  stop_buffer_atr_m15: 0.2
+  rr: 2.0
+  max_hold_bars: 144           # 12 hours of M5 bars
+
+D_mean_reversion:
+  timeframe: M15
+  bb_period: 20
+  bb_k: 2.0
+  rsi_period: 14
+  rsi_low: 30
+  rsi_high: 70
+  adx_max: 20                  # range-bound only
+  adx_disable: 25              # never trade above this (strong trend)
+  vwap_dev_atr: 1.0            # price at least 1 ATR beyond session VWAP
+  stop_buffer_atr: 0.5
+  target: mid                  # middle band
+  min_rr: 1.0                  # mean reversion targets are short; trades below 1R are skipped
+  max_hold_bars: 32
+
+E_session_breakout:
+  timeframe: M15
+  sessions:
+    london: {range_start_london: 480, range_minutes: 60, entry_window_minutes: 180, flat_ny: 720}
+    newyork: {range_start_ny: 510, range_minutes: 60, entry_window_minutes: 180, flat_ny: 960}
+  min_range_atr: 0.3
+  max_range_atr: 3.0
+  rr: 2.0
+
+F_liquidity_sweep:
+  timeframe: M15
+  killzones_ny: [[120, 300], [420, 660]]   # London 02-05, NY 07-11 (NY time)
+  swing_left: 2
+  swing_right: 2
+  level_lookback_bars: 96      # swing levels from the last 24h
+  mss_window_bars: 12
+  displacement_atr: 1.0
+  fvg_min_atr: 0.1
+  entry: ce                    # FVG midpoint
+  stop_buffer_atr: 0.1
+  min_risk_atr: 0.3
+  max_risk_atr: 4.0
+  rr: 2.0
+  expiry_bars: 8
+  flat_ny: 960
+
+G_volatility_squeeze:
+  timeframe: H1
+  bb_period: 20
+  bb_k: 2.0
+  kc_period: 20
+  kc_k: 1.5
+  min_squeeze_bars: 6
+  momentum_lookback: 12
+  stop_atr: 1.5
+  rr: 2.0
+  max_hold_bars: 48
+
+H_macro_filter:
+  timeframe: H1
+  base_strategy: A_trend_following
+  dxy_symbol: USDX-DEC26
+  dxy_ema: 20
+  corr_window_days: 60
+  corr_threshold: -0.3         # only use the DXY filter while gold and DXY are clearly inverse
+  us10y: disabled              # no data source in MT5
+  calendar: disabled           # no data source in MT5

@@ -1,0 +1,130 @@
+{
+  "A_trend_following": {
+    "timeframe": "H1",
+    "period": "2013-06-03..2026-12-02",
+    "signals": 1715,
+    "per_year": 127.1,
+    "long_pct": 58.4,
+    "orders": {
+      "market": 1715
+    },
+    "examples": [
+      "2026-11-25 13:00:00 SHORT: EMA50<EMA200, ADX 27, close below 20-bar low",
+      "2026-11-25 15:00:00 SHORT: EMA50<EMA200, ADX 30, close below 20-bar low",
+      "2026-11-25 17:00:00 SHORT: EMA50<EMA200, ADX 35, close below 20-bar low"
+    ],
+    "seconds": 0.1
+  },
+  "B_breakout": {
+    "timeframe": "H1",
+    "period": "2013-06-03..2026-12-02",
+    "signals": 1995,
+    "per_year": 147.8,
+    "long_pct": 54.5,
+    "orders": {
+      "market": 1995
+    },
+    "examples": [
+      "2026-11-27 04:00:00 LONG: H1 close above PDH 3606.83 by 0.78 ATR",
+      "2026-11-30 01:00:00 LONG: H1 close above PDH 3684.98 by 0.41 ATR",
+      "2026-12-01 03:00:00 SHORT: H1 close below PDL 3608.33 by 0.92 ATR"
+    ],
+    "seconds": 0.3
+  },
+  "C_trend_pullback": {
+    "timeframe": "M5",
+    "period": "2025-07-10..2026-12-02",
+    "signals": 254,
+    "per_year": 182.3,
+    "long_pct": 58.3,
+    "orders": {
+      "market": 254
+    },
+    "examples": [
+      "2026-11-23 15:30:00 SHORT: H4+H1 trend down, M15 RSI pullback, M5 close back below EMA20",
+      "2026-12-02 07:45:00 SHORT: H4+H1 trend down, M15 RSI pullback, M5 close back below EMA20",
+      "2026-12-02 09:00:00 SHORT: H4+H1 trend down, M15 RSI pullback, M5 close back below EMA20"
+    ],
+    "seconds": 0.4
+  },
+  "D_mean_reversion": {
+    "timeframe": "M15",
+    "period": "2022-09-22..2026-12-02",
+    "signals": 51,
+    "per_year": 12.2,
+    "long_pct": 37.3,
+    "orders": {
+      "market": 51
+    },
+    "examples": [
+      "2026-06-17 17:30:00 SHORT: range (ADX 16), close back inside Bollinger after RSI 77, 3.7 ATR from VWAP",
+      "2026-07-28 03:30:00 LONG: range (ADX 16), close back inside Bollinger after RSI 30, 1.5 ATR from VWAP",
+      "2026-11-19 17:30:00 LONG: range (ADX 19), close back inside Bollinger after RSI 24, 4.2 ATR from VWAP"
+    ],
+    "seconds": 0.2
+  },
+  "E_session_breakout": {
+    "timeframe": "M15",
+    "period": "2022-09-22..2026-12-02",
+    "signals": 1421,
+    "per_year": 339.0,
+    "long_pct": 51.4,
+    "orders": {
+      "market": 1421
+    },
+    "examples": [
+      "2026-12-01 11:00:00 LONG: london opening range 3640.58-3653.96 broken, M15 close 3654.80",
+      "2026-12-01 16:30:00 SHORT: newyork opening range 3635.95-3653.78 broken, M15 close 3633.68",
+      "2026-12-02 12:15:00 LONG: london opening range 3612.35-3626.69 broken, M15 close 3629.17"
+    ],
+    "seconds": 0.0
+  },
+  "F_liquidity_sweep": {
+    "timeframe": "M15",
+    "period": "2022-09-22..2026-12-02",
+    "signals": 337,
+    "per_year": 80.4,
+    "long_pct": 51.0,
+    "orders": {
+      "limit": 337
+    },
+    "examples": [
+      "2026-11-18 15:30:00 LONG: sell-side liquidity swept (swing low), MSS with displacement, limit at FVG midpoint",
+      "2026-11-23 10:00:00 SHORT: buy-side liquidity swept (previous-day high), MSS with displacement, limit at FVG midpoint",
+      "2026-11-24 15:30:00 SHORT: buy-side liquidity swept (swing high), MSS with displacement, limit at FVG midpoint"
+    ],
+    "seconds": 1.6
+  },
+  "G_volatility_squeeze": {
+    "timeframe": "H1",
+    "period": "2013-06-03..2026-12-02",
+    "signals": 556,
+    "per_year": 41.2,
+    "long_pct": 48.2,
+    "orders": {
+      "market": 556
+    },
+    "examples": [
+      "2026-10-22 06:00:00 SHORT: squeeze for 8 bars released, close below lower Bollinger band",
+      "2026-10-27 16:00:00 LONG: squeeze for 17 bars released, close above upper Bollinger band",
+      "2026-11-27 05:00:00 LONG: squeeze for 10 bars released, close above upper Bollinger band"
+    ],
+    "seconds": 0.0
+  },
+  "H_macro_filter": {
+    "timeframe": "H1",
+    "period": "2013-06-03..2026-12-02",
+    "signals": 1244,
+    "per_year": 92.2,
+    "long_pct": 56.5,
+    "orders": {
+      "market": 1244
+    },
+    "examples": [
+      "2026-11-25 13:00:00 SHORT: EMA50<EMA200, ADX 27, close below 20-bar low | macro: inverse regime (corr -0.33), DXY trend agrees",
+      "2026-11-25 15:00:00 SHORT: EMA50<EMA200, ADX 30, close below 20-bar low | macro: inverse regime (corr -0.33), DXY trend agrees",
+      "2026-11-25 17:00:00 SHORT: EMA50<EMA200, ADX 35, close below 20-bar low | macro: inverse regime (corr -0.33), DXY trend agrees"
+    ],
+    "seconds": 0.1
+  }
+}

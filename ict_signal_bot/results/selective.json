@@ -1,0 +1,128 @@
+{
+  "rr1": {
+    "coef": {
+      "const": -0.0645,
+      "range_atr": 0.0311,
+      "prev_move_atr": -0.0044,
+      "trend_dist_atr": -0.0017,
+      "aligned": 0.0072,
+      "bars_to_break": 1.2565,
+      "asia_close_pos": 0.0095,
+      "entry_hour": -1.2554,
+      "is_long": -0.0649,
+      "mon": 0.0034,
+      "fri": -0.0022
+    },
+    "filtered": {
+      "IS_2014_2020": {
+        "trades": 1444,
+        "per_week": 3.96,
+        "win_pct": 51.5,
+        "exp_r": 0.011,
+        "t": 0.52,
+        "months_pos_pct": 59.5,
+        "200usd_at_1pct_risk": 224,
+        "lowest": 166,
+        "max_dd_pct": 23.5
+      },
+      "OOS_2021_2026": {
+        "trades": 1297,
+        "per_week": 4.21,
+        "win_pct": 49.1,
+        "exp_r": -0.031,
+        "t": -1.38,
+        "months_pos_pct": 37.5,
+        "200usd_at_1pct_risk": 128,
+        "lowest": 103,
+        "max_dd_pct": 51.4
+      }
+    },
+    "unfiltered": {
+      "IS_2014_2020": {
+        "trades": 1805,
+        "per_week": 4.95,
+        "win_pct": 47.6,
+        "exp_r": -0.087,
+        "t": -4.09,
+        "months_pos_pct": 29.8,
+        "200usd_at_1pct_risk": 39,
+        "lowest": 37,
+        "max_dd_pct": 81.5
+      },
+      "OOS_2021_2026": {
+        "trades": 1543,
+        "per_week": 5.01,
+        "win_pct": 47.4,
+        "exp_r": -0.074,
+        "t": -3.2,
+        "months_pos_pct": 38.9,
+        "200usd_at_1pct_risk": 60,
+        "lowest": 57,
+        "max_dd_pct": 72.5
+      }
+    }
+  },
+  "rr2": {
+    "coef": {
+      "const": -0.049,
+      "range_atr": 0.0275,
+      "prev_move_atr": -0.0032,
+      "trend_dist_atr": 0.0052,
+      "aligned": -0.0028,
+      "bars_to_break": 1.2932,
+      "asia_close_pos": 0.0041,
+      "entry_hour": -1.2931,
+      "is_long": -0.0704,
+      "mon": 0.0034,
+      "fri": -0.0048
+    },
+    "filtered": {
+      "IS_2014_2020": {
+        "trades": 1420,
+        "per_week": 3.89,
+        "win_pct": 47.9,
+        "exp_r": 0.014,
+        "t": 0.56,
+        "months_pos_pct": 52.4,
+        "200usd_at_1pct_risk": 230,
+        "lowest": 180,
+        "max_dd_pct": 36.0
+      },
+      "OOS_2021_2026": {
+        "trades": 1270,
+        "per_week": 4.12,
+        "win_pct": 46.4,
+        "exp_r": -0.017,
+        "t": -0.63,
+        "months_pos_pct": 48.6,
+        "200usd_at_1pct_risk": 153,
+        "lowest": 119,
+        "max_dd_pct": 49.9
+      }
+    },
+    "unfiltered": {
+      "IS_2014_2020": {
+        "trades": 1805,
+        "per_week": 4.95,
+        "win_pct": 40.2,
+        "exp_r": -0.079,
+        "t": -3.0,
+        "months_pos_pct": 32.1,
+        "200usd_at_1pct_risk": 43,
+        "lowest": 38,
+        "max_dd_pct": 81.1
+      },
+      "OOS_2021_2026": {
+        "trades": 1543,
+        "per_week": 5.01,
+        "win_pct": 40.6,
+        "exp_r": -0.039,
+        "t": -1.33,
+        "months_pos_pct": 45.8,
+        "200usd_at_1pct_risk": 100,
+        "lowest": 85,
+        "max_dd_pct": 65.2
+      }
+    }
+  }
+}

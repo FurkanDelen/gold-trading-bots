@@ -1,0 +1,33 @@
+# PHASE 4 - fixed BEFORE running (2026-12-02). Do not edit after seeing results.
+walk_forward:
+  units: 8            # train+validation span split into 8 equal time units
+  is_units: 3         # optimise on 3 units ...
+  oos_units: 1        # ... evaluate on the next 1, then roll by 1
+  min_is_trades: 20   # below this the default parameters are used for that window
+
+gate:                 # all must hold to open the sealed TEST period
+  min_oos_trades: 60
+  min_oos_avg_r: 0.05
+  min_oos_profit_factor: 1.10
+  stress_spread_mult: 1.5   # OOS avg R must stay > 0 with 1.5x spread
+
+monte_carlo:
+  simulations: 5000
+  seed: 42
+
+stress:
+  - {spread: 1.5, slippage: 1.0}
+  - {spread: 2.0, slippage: 1.0}
+  - {spread: 1.0, slippage: 2.0}
+  - {spread: 1.0, slippage: 3.0}
+  - {spread: 2.0, slippage: 3.0}
+
+grids:                # 2 parameters x 3 values per strategy (default value in the middle)
+  A_trend_following:   {adx_min: [20, 25, 30], stop_atr: [1.5, 2.0, 3.0]}
+  B_breakout:          {min_close_beyond_atr: [0.05, 0.10, 0.20], stop_atr: [0.5, 1.0, 1.5]}
+  C_trend_pullback:    {m15_rsi_pullback: [35, 40, 45], max_extension_atr_h1: [1.5, 2.0, 3.0]}
+  D_mean_reversion:    {adx_max: [15, 20, 25], vwap_dev_atr: [0.5, 1.0, 1.5]}
+  E_session_breakout:  {min_range_atr: [0.2, 0.3, 0.5], max_range_atr: [2.0, 3.0, 4.0]}
+  F_liquidity_sweep:   {displacement_atr: [0.7, 1.0, 1.3], mss_window_bars: [8, 12, 16]}
+  G_volatility_squeeze: {min_squeeze_bars: [4, 6, 10], stop_atr: [1.0, 1.5, 2.0]}
+  H_macro_filter:      {corr_threshold: [-0.2, -0.3, -0.5], dxy_ema: [10, 20, 50]}

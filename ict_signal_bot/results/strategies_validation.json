@@ -1,0 +1,226 @@
+{
+  "A_donchian": {
+    "passed": false,
+    "checks": {
+      "oos_trades": true,
+      "oos_pf": false,
+      "oos_expectancy": false,
+      "oos_dd": true,
+      "is_positive": true,
+      "years_positive": false
+    },
+    "best": {
+      "n_in": 100,
+      "m_out": 10,
+      "short": true
+    },
+    "is": {
+      "trades": 32,
+      "win_rate": 53.1,
+      "expectancy_r": 0.649,
+      "total_r": 20.76,
+      "profit_factor": 3.01,
+      "max_dd_r": 2.71,
+      "per_month": 0.2
+    },
+    "oos": {
+      "trades": 47,
+      "win_rate": 29.8,
+      "expectancy_r": -0.128,
+      "total_r": -6.0,
+      "profit_factor": 0.79,
+      "max_dd_r": 9.44,
+      "per_month": 0.3
+    },
+    "oos_no_swap": {
+      "trades": 47,
+      "win_rate": 31.9,
+      "expectancy_r": 0.013,
+      "total_r": 0.63,
+      "profit_factor": 1.02,
+      "max_dd_r": 8.53,
+      "per_month": 0.3
+    },
+    "oos_years": {
+      "2014": -0.75,
+      "2015": -1.66,
+      "2016": -2.87,
+      "2017": -2.5,
+      "2018": 2.96,
+      "2019": 4.33,
+      "2020": -2.42,
+      "2021": -1.25,
+      "2022": -0.59,
+      "2023": -4.47,
+      "2024": 1.98,
+      "2025": 4.76,
+      "2026": -3.53
+    },
+    "year_share": 0.3076923076923077
+  },
+  "B_ma_trend": {
+    "passed": false,
+    "checks": {
+      "oos_trades": true,
+      "oos_pf": true,
+      "oos_expectancy": true,
+      "oos_dd": true,
+      "is_positive": false,
+      "years_positive": false
+    },
+    "best": {
+      "fast": 20,
+      "slow": 100,
+      "short": true
+    },
+    "is": {
+      "trades": 53,
+      "win_rate": 22.6,
+      "expectancy_r": -0.02,
+      "total_r": -1.04,
+      "profit_factor": 0.97,
+      "max_dd_r": 14.97,
+      "per_month": 0.4
+    },
+    "oos": {
+      "trades": 37,
+      "win_rate": 27.0,
+      "expectancy_r": 0.501,
+      "total_r": 18.52,
+      "profit_factor": 1.79,
+      "max_dd_r": 14.55,
+      "per_month": 0.2
+    },
+    "oos_no_swap": {
+      "trades": 37,
+      "win_rate": 29.7,
+      "expectancy_r": 0.806,
+      "total_r": 29.82,
+      "profit_factor": 2.47,
+      "max_dd_r": 8.33,
+      "per_month": 0.2
+    },
+    "oos_years": {
+      "2014": -3.4,
+      "2015": -1.5,
+      "2016": 0.04,
+      "2017": -3.7,
+      "2018": 1.76,
+      "2019": 0.78,
+      "2020": -2.49,
+      "2021": -5.01,
+      "2022": 0.94,
+      "2023": 29.93,
+      "2026": 1.17
+    },
+    "year_share": 0.5454545454545454
+  },
+  "C_tsmom": {
+    "passed": false,
+    "checks": {
+      "oos_trades": true,
+      "oos_pf": true,
+      "oos_expectancy": true,
+      "oos_dd": true,
+      "is_positive": true,
+      "years_positive": false
+    },
+    "best": {
+      "lookback": 126,
+      "short": true
+    },
+    "is": {
+      "trades": 32,
+      "win_rate": 34.4,
+      "expectancy_r": 0.482,
+      "total_r": 15.43,
+      "profit_factor": 1.78,
+      "max_dd_r": 11.06,
+      "per_month": 0.2
+    },
+    "oos": {
+      "trades": 36,
+      "win_rate": 22.2,
+      "expectancy_r": 0.434,
+      "total_r": 15.62,
+      "profit_factor": 1.65,
+      "max_dd_r": 11.29,
+      "per_month": 0.2
+    },
+    "oos_no_swap": {
+      "trades": 36,
+      "win_rate": 30.6,
+      "expectancy_r": 0.82,
+      "total_r": 29.5,
+      "profit_factor": 2.4,
+      "max_dd_r": 9.37,
+      "per_month": 0.2
+    },
+    "oos_years": {
+      "2014": 1.87,
+      "2015": 1.98,
+      "2016": 0.2,
+      "2017": -3.85,
+      "2018": -4.35,
+      "2019": 12.13,
+      "2021": -4.49,
+      "2022": -3.77,
+      "2023": -3.02,
+      "2024": 17.27,
+      "2026": 1.67
+    },
+    "year_share": 0.5454545454545454
+  },
+  "D_asia_breakout": {
+    "passed": false,
+    "checks": {
+      "oos_trades": true,
+      "oos_pf": false,
+      "oos_expectancy": false,
+      "oos_dd": false,
+      "is_positive": true,
+      "years_positive": true
+    },
+    "best": {
+      "rr": 2.0,
+      "sl_mode": "opp",
+      "trend": "d1_ema"
+    },
+    "is": {
+      "trades": 773,
+      "win_rate": 46.7,
+      "expectancy_r": 0.047,
+      "total_r": 36.19,
+      "profit_factor": 1.11,
+      "max_dd_r": 19.64,
+      "per_month": 9.2
+    },
+    "oos": {
+      "trades": 674,
+      "win_rate": 45.8,
+      "expectancy_r": 0.07,
+      "total_r": 46.88,
+      "profit_factor": 1.16,
+      "max_dd_r": 43.27,
+      "per_month": 9.5
+    },
+    "oos_no_swap": {
+      "trades": 674,
+      "win_rate": 45.8,
+      "expectancy_r": 0.07,
+      "total_r": 46.88,
+      "profit_factor": 1.16,
+      "max_dd_r": 43.27,
+      "per_month": 9.5
+    },
+    "oos_years": {
+      "2021": 15.52,
+      "2022": 7.77,
+      "2023": -26.02,
+      "2024": 19.17,
+      "2025": 8.14,
+      "2026": 22.3
+    },
+    "year_share": 0.8333333333333334
+  }
+}

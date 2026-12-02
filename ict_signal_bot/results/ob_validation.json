@@ -1,0 +1,494 @@
+{
+  "passed": false,
+  "checks": {
+    "oos_trades": true,
+    "oos_pf": false,
+    "oos_expectancy": false,
+    "oos_dd": false,
+    "is_positive": true,
+    "robustness": false,
+    "years_positive": false
+  },
+  "robust_share": 0.0,
+  "year_share": 0.0,
+  "best": {
+    "combo": {
+      "entry": "top",
+      "rr": 3.0,
+      "bias": "none",
+      "require_fvg": false
+    },
+    "is": {
+      "trades": 593,
+      "win_rate": 27.2,
+      "expectancy_r": 0.05,
+      "total_r": 29.41,
+      "profit_factor": 1.07,
+      "max_dd_r": 53.73,
+      "per_month": 7.1
+    },
+    "oos": {
+      "trades": 500,
+      "win_rate": 20.8,
+      "expectancy_r": -0.195,
+      "total_r": -97.47,
+      "profit_factor": 0.75,
+      "max_dd_r": 110.23,
+      "per_month": 7.1
+    },
+    "oos_years": {
+      "2021": -7.14,
+      "2022": -26.35,
+      "2023": -3.0,
+      "2024": -39.0,
+      "2025": -21.92,
+      "2026": -0.05
+    }
+  },
+  "top5": [
+    {
+      "combo": {
+        "entry": "top",
+        "rr": 3.0,
+        "bias": "none",
+        "require_fvg": false
+      },
+      "is": {
+        "trades": 593,
+        "win_rate": 27.2,
+        "expectancy_r": 0.05,
+        "total_r": 29.41,
+        "profit_factor": 1.07,
+        "max_dd_r": 53.73,
+        "per_month": 7.1
+      },
+      "oos": {
+        "trades": 500,
+        "win_rate": 20.8,
+        "expectancy_r": -0.195,
+        "total_r": -97.47,
+        "profit_factor": 0.75,
+        "max_dd_r": 110.23,
+        "per_month": 7.1
+      },
+      "oos_years": {
+        "2021": -7.14,
+        "2022": -26.35,
+        "2023": -3.0,
+        "2024": -39.0,
+        "2025": -21.92,
+        "2026": -0.05
+      }
+    },
+    {
+      "combo": {
+        "entry": "top",
+        "rr": 3.0,
+        "bias": "d1_ema",
+        "require_fvg": false
+      },
+      "is": {
+        "trades": 368,
+        "win_rate": 26.9,
+        "expectancy_r": 0.032,
+        "total_r": 11.64,
+        "profit_factor": 1.04,
+        "max_dd_r": 46.79,
+        "per_month": 4.4
+      },
+      "oos": {
+        "trades": 324,
+        "win_rate": 23.8,
+        "expectancy_r": -0.089,
+        "total_r": -28.99,
+        "profit_factor": 0.88,
+        "max_dd_r": 45.27,
+        "per_month": 4.6
+      },
+      "oos_years": {
+        "2021": -17.14,
+        "2022": -12.59,
+        "2023": -3.54,
+        "2024": 10.0,
+        "2025": -3.22,
+        "2026": -2.5
+      }
+    },
+    {
+      "combo": {
+        "entry": "top",
+        "rr": 2.0,
+        "bias": "none",
+        "require_fvg": false
+      },
+      "is": {
+        "trades": 559,
+        "win_rate": 34.7,
+        "expectancy_r": 0.021,
+        "total_r": 11.56,
+        "profit_factor": 1.03,
+        "max_dd_r": 43.94,
+        "per_month": 6.7
+      },
+      "oos": {
+        "trades": 479,
+        "win_rate": 30.1,
+        "expectancy_r": -0.104,
+        "total_r": -50.01,
+        "profit_factor": 0.85,
+        "max_dd_r": 68.91,
+        "per_month": 6.8
+      },
+      "oos_years": {
+        "2021": -6.14,
+        "2022": -14.0,
+        "2023": -5.0,
+        "2024": -21.0,
+        "2025": 6.69,
+        "2026": -10.56
+      }
+    },
+    {
+      "combo": {
+        "entry": "top",
+        "rr": 2.0,
+        "bias": "d1_ema",
+        "require_fvg": false
+      },
+      "is": {
+        "trades": 336,
+        "win_rate": 33.3,
+        "expectancy_r": -0.016,
+        "total_r": -5.41,
+        "profit_factor": 0.98,
+        "max_dd_r": 33.73,
+        "per_month": 4.0
+      },
+      "oos": {
+        "trades": 293,
+        "win_rate": 32.1,
+        "expectancy_r": -0.045,
+        "total_r": -13.25,
+        "profit_factor": 0.93,
+        "max_dd_r": 35.25,
+        "per_month": 4.1
+      },
+      "oos_years": {
+        "2021": -6.14,
+        "2022": -11.0,
+        "2023": -1.0,
+        "2024": 2.0,
+        "2025": 3.89,
+        "2026": -1.0
+      }
+    },
+    {
+      "combo": {
+        "entry": "top",
+        "rr": 3.0,
+        "bias": "d1_ema",
+        "require_fvg": true
+      },
+      "is": {
+        "trades": 106,
+        "win_rate": 24.5,
+        "expectancy_r": -0.023,
+        "total_r": -2.45,
+        "profit_factor": 0.97,
+        "max_dd_r": 23.0,
+        "per_month": 1.3
+      },
+      "oos": {
+        "trades": 88,
+        "win_rate": 25.0,
+        "expectancy_r": -0.014,
+        "total_r": -1.24,
+        "profit_factor": 0.98,
+        "max_dd_r": 20.11,
+        "per_month": 1.2
+      },
+      "oos_years": {
+        "2021": -4.0,
+        "2022": 9.41,
+        "2023": -1.54,
+        "2024": -2.0,
+        "2025": -7.11,
+        "2026": 4.0
+      }
+    }
+  ],
+  "all_is": [
+    {
+      "combo": {
+        "entry": "top",
+        "rr": 2.0,
+        "bias": "none",
+        "require_fvg": false
+      },
+      "is": {
+        "trades": 559,
+        "win_rate": 34.7,
+        "expectancy_r": 0.021,
+        "total_r": 11.56,
+        "profit_factor": 1.03,
+        "max_dd_r": 43.94,
+        "per_month": 6.7
+      }
+    },
+    {
+      "combo": {
+        "entry": "top",
+        "rr": 2.0,
+        "bias": "none",
+        "require_fvg": true
+      },
+      "is": {
+        "trades": 146,
+        "win_rate": 26.0,
+        "expectancy_r": -0.213,
+        "total_r": -31.06,
+        "profit_factor": 0.71,
+        "max_dd_r": 35.06,
+        "per_month": 1.7
+      }
+    },
+    {
+      "combo": {
+        "entry": "top",
+        "rr": 2.0,
+        "bias": "d1_ema",
+        "require_fvg": false
+      },
+      "is": {
+        "trades": 336,
+        "win_rate": 33.3,
+        "expectancy_r": -0.016,
+        "total_r": -5.41,
+        "profit_factor": 0.98,
+        "max_dd_r": 33.73,
+        "per_month": 4.0
+      }
+    },
+    {
+      "combo": {
+        "entry": "top",
+        "rr": 2.0,
+        "bias": "d1_ema",
+        "require_fvg": true
+      },
+      "is": {
+        "trades": 76,
+        "win_rate": 27.6,
+        "expectancy_r": -0.159,
+        "total_r": -12.06,
+        "profit_factor": 0.78,
+        "max_dd_r": 27.0,
+        "per_month": 0.9
+      }
+    },
+    {
+      "combo": {
+        "entry": "top",
+        "rr": 3.0,
+        "bias": "none",
+        "require_fvg": false
+      },
+      "is": {
+        "trades": 593,
+        "win_rate": 27.2,
+        "expectancy_r": 0.05,
+        "total_r": 29.41,
+        "profit_factor": 1.07,
+        "max_dd_r": 53.73,
+        "per_month": 7.1
+      }
+    },
+    {
+      "combo": {
+        "entry": "top",
+        "rr": 3.0,
+        "bias": "none",
+        "require_fvg": true
+      },
+      "is": {
+        "trades": 193,
+        "win_rate": 20.2,
+        "expectancy_r": -0.178,
+        "total_r": -34.37,
+        "profit_factor": 0.77,
+        "max_dd_r": 37.37,
+        "per_month": 2.3
+      }
+    },
+    {
+      "combo": {
+        "entry": "top",
+        "rr": 3.0,
+        "bias": "d1_ema",
+        "require_fvg": false
+      },
+      "is": {
+        "trades": 368,
+        "win_rate": 26.9,
+        "expectancy_r": 0.032,
+        "total_r": 11.64,
+        "profit_factor": 1.04,
+        "max_dd_r": 46.79,
+        "per_month": 4.4
+      }
+    },
+    {
+      "combo": {
+        "entry": "top",
+        "rr": 3.0,
+        "bias": "d1_ema",
+        "require_fvg": true
+      },
+      "is": {
+        "trades": 106,
+        "win_rate": 24.5,
+        "expectancy_r": -0.023,
+        "total_r": -2.45,
+        "profit_factor": 0.97,
+        "max_dd_r": 23.0,
+        "per_month": 1.3
+      }
+    },
+    {
+      "combo": {
+        "entry": "mt",
+        "rr": 2.0,
+        "bias": "none",
+        "require_fvg": false
+      },
+      "is": {
+        "trades": 329,
+        "win_rate": 28.0,
+        "expectancy_r": -0.159,
+        "total_r": -52.39,
+        "profit_factor": 0.78,
+        "max_dd_r": 71.0,
+        "per_month": 3.9
+      }
+    },
+    {
+      "combo": {
+        "entry": "mt",
+        "rr": 2.0,
+        "bias": "none",
+        "require_fvg": true
+      },
+      "is": {
+        "trades": 47,
+        "win_rate": 19.1,
+        "expectancy_r": -0.455,
+        "total_r": -21.38,
+        "profit_factor": 0.44,
+        "max_dd_r": 24.38,
+        "per_month": 0.6
+      }
+    },
+    {
+      "combo": {
+        "entry": "mt",
+        "rr": 2.0,
+        "bias": "d1_ema",
+        "require_fvg": false
+      },
+      "is": {
+        "trades": 187,
+        "win_rate": 27.3,
+        "expectancy_r": -0.189,
+        "total_r": -35.38,
+        "profit_factor": 0.74,
+        "max_dd_r": 46.38,
+        "per_month": 2.2
+      }
+    },
+    {
+      "combo": {
+        "entry": "mt",
+        "rr": 2.0,
+        "bias": "d1_ema",
+        "require_fvg": true
+      },
+      "is": {
+        "trades": 28,
+        "win_rate": 25.0,
+        "expectancy_r": -0.299,
+        "total_r": -8.38,
+        "profit_factor": 0.6,
+        "max_dd_r": 14.38,
+        "per_month": 0.3
+      }
+    },
+    {
+      "combo": {
+        "entry": "mt",
+        "rr": 3.0,
+        "bias": "none",
+        "require_fvg": false
+      },
+      "is": {
+        "trades": 474,
+        "win_rate": 22.8,
+        "expectancy_r": -0.101,
+        "total_r": -48.09,
+        "profit_factor": 0.87,
+        "max_dd_r": 73.31,
+        "per_month": 5.6
+      }
+    },
+    {
+      "combo": {
+        "entry": "mt",
+        "rr": 3.0,
+        "bias": "none",
+        "require_fvg": true
+      },
+      "is": {
+        "trades": 120,
+        "win_rate": 18.3,
+        "expectancy_r": -0.287,
+        "total_r": -34.38,
+        "profit_factor": 0.65,
+        "max_dd_r": 40.38,
+        "per_month": 1.4
+      }
+    },
+    {
+      "combo": {
+        "entry": "mt",
+        "rr": 3.0,
+        "bias": "d1_ema",
+        "require_fvg": false
+      },
+      "is": {
+        "trades": 290,
+        "win_rate": 23.4,
+        "expectancy_r": -0.091,
+        "total_r": -26.48,
+        "profit_factor": 0.88,
+        "max_dd_r": 40.69,
+        "per_month": 3.5
+      }
+    },
+    {
+      "combo": {
+        "entry": "mt",
+        "rr": 3.0,
+        "bias": "d1_ema",
+        "require_fvg": true
+      },
+      "is": {
+        "trades": 63,
+        "win_rate": 22.2,
+        "expectancy_r": -0.149,
+        "total_r": -9.38,
+        "profit_factor": 0.81,
+        "max_dd_r": 19.38,
+        "per_month": 0.8
+      }
+    }
+  ]
+}

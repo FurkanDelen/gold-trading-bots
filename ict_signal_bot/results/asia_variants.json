@@ -1,0 +1,167 @@
+{
+  "GOLD 2014-2020 (secim)|V0_base": {
+    "trades": 773,
+    "win_rate": 46.7,
+    "expectancy_r": 0.047,
+    "total_r": 36.19,
+    "profit_factor": 1.11,
+    "max_dd_r": 19.64,
+    "per_month": 9.2,
+    "t": 1.2,
+    "years_pos": "5/7"
+  },
+  "GOLD 2014-2020 (secim)|V1_tight": {
+    "trades": 307,
+    "win_rate": 47.2,
+    "expectancy_r": 0.159,
+    "total_r": 48.95,
+    "profit_factor": 1.33,
+    "max_dd_r": 14.23,
+    "per_month": 3.7,
+    "t": 2.22,
+    "years_pos": "6/7"
+  },
+  "GOLD 2014-2020 (secim)|V2_tight_rr3": {
+    "trades": 307,
+    "win_rate": 45.3,
+    "expectancy_r": 0.163,
+    "total_r": 50.17,
+    "profit_factor": 1.33,
+    "max_dd_r": 16.53,
+    "per_month": 3.7,
+    "t": 2.06,
+    "years_pos": "5/7"
+  },
+  "GOLD 2021+ (gorulmus)|V0_base": {
+    "trades": 674,
+    "win_rate": 45.8,
+    "expectancy_r": 0.07,
+    "total_r": 46.88,
+    "profit_factor": 1.16,
+    "max_dd_r": 43.27,
+    "per_month": 9.5,
+    "t": 1.67,
+    "years_pos": "5/6"
+  },
+  "GOLD 2021+ (gorulmus)|V1_tight": {
+    "trades": 203,
+    "win_rate": 41.9,
+    "expectancy_r": 0.088,
+    "total_r": 17.79,
+    "profit_factor": 1.17,
+    "max_dd_r": 27.31,
+    "per_month": 2.9,
+    "t": 0.97,
+    "years_pos": "3/6"
+  },
+  "GOLD 2021+ (gorulmus)|V2_tight_rr3": {
+    "trades": 203,
+    "win_rate": 39.9,
+    "expectancy_r": 0.101,
+    "total_r": 20.45,
+    "profit_factor": 1.19,
+    "max_dd_r": 32.52,
+    "per_month": 2.9,
+    "t": 1.0,
+    "years_pos": "4/6"
+  },
+  "EURUSD 2014+ (YENI)|V0_base": {
+    "trades": 1565,
+    "win_rate": 41.3,
+    "expectancy_r": 0.011,
+    "total_r": 16.91,
+    "profit_factor": 1.02,
+    "max_dd_r": 58.65,
+    "per_month": 10.1,
+    "t": 0.36,
+    "years_pos": "6/13"
+  },
+  "EURUSD 2014+ (YENI)|V1_tight": {
+    "trades": 816,
+    "win_rate": 39.6,
+    "expectancy_r": 0.033,
+    "total_r": 26.72,
+    "profit_factor": 1.06,
+    "max_dd_r": 46.54,
+    "per_month": 5.3,
+    "t": 0.72,
+    "years_pos": "6/13"
+  },
+  "EURUSD 2014+ (YENI)|V2_tight_rr3": {
+    "trades": 816,
+    "win_rate": 37.5,
+    "expectancy_r": 0.046,
+    "total_r": 37.84,
+    "profit_factor": 1.08,
+    "max_dd_r": 44.49,
+    "per_month": 5.3,
+    "t": 0.92,
+    "years_pos": "8/13"
+  },
+  "GBPUSD 2014+ (YENI)|V0_base": {
+    "trades": 1603,
+    "win_rate": 40.5,
+    "expectancy_r": 0.001,
+    "total_r": 1.11,
+    "profit_factor": 1.0,
+    "max_dd_r": 54.46,
+    "per_month": 10.3,
+    "t": 0.02,
+    "years_pos": "5/13"
+  },
+  "GBPUSD 2014+ (YENI)|V1_tight": {
+    "trades": 965,
+    "win_rate": 38.7,
+    "expectancy_r": 0.013,
+    "total_r": 12.4,
+    "profit_factor": 1.02,
+    "max_dd_r": 55.24,
+    "per_month": 6.2,
+    "t": 0.31,
+    "years_pos": "8/13"
+  },
+  "GBPUSD 2014+ (YENI)|V2_tight_rr3": {
+    "trades": 965,
+    "win_rate": 35.6,
+    "expectancy_r": 0.017,
+    "total_r": 15.98,
+    "profit_factor": 1.03,
+    "max_dd_r": 59.79,
+    "per_month": 6.2,
+    "t": 0.36,
+    "years_pos": "8/13"
+  },
+  "USDJPY 2014+ (YENI)|V0_base": {
+    "trades": 1404,
+    "win_rate": 49.1,
+    "expectancy_r": 0.045,
+    "total_r": 63.56,
+    "profit_factor": 1.12,
+    "max_dd_r": 18.14,
+    "per_month": 9.1,
+    "t": 1.82,
+    "years_pos": "10/13"
+  },
+  "USDJPY 2014+ (YENI)|V1_tight": {
+    "trades": 257,
+    "win_rate": 47.1,
+    "expectancy_r": 0.128,
+    "total_r": 32.77,
+    "profit_factor": 1.28,
+    "max_dd_r": 13.0,
+    "per_month": 1.7,
+    "t": 1.72,
+    "years_pos": "11/13"
+  },
+  "USDJPY 2014+ (YENI)|V2_tight_rr3": {
+    "trades": 257,
+    "win_rate": 46.7,
+    "expectancy_r": 0.188,
+    "total_r": 48.43,
+    "profit_factor": 1.41,
+    "max_dd_r": 10.29,
+    "per_month": 1.7,
+    "t": 2.26,
+    "years_pos": "11/13"
+  }
+}

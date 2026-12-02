@@ -1,0 +1,152 @@
+{
+  "2014-2020|BASE": {
+    "trades": 2999,
+    "per_day": 1.64,
+    "stop_pct": 33.6,
+    "exp_r": 0.029,
+    "end_usd": 1525,
+    "max_dd_usd": 131,
+    "low": 968,
+    "years_pos": "5/7"
+  },
+  "2014-2020|F1_no_friday": {
+    "trades": 2435,
+    "per_day": 1.33,
+    "stop_pct": 31.7,
+    "exp_r": 0.051,
+    "end_usd": 1691,
+    "max_dd_usd": 150,
+    "low": 983,
+    "years_pos": "5/7"
+  },
+  "2014-2020|F2_no_counter_move": {
+    "trades": 2383,
+    "per_day": 1.31,
+    "stop_pct": 33.5,
+    "exp_r": 0.058,
+    "end_usd": 1881,
+    "max_dd_usd": 97,
+    "low": 978,
+    "years_pos": "6/7"
+  },
+  "2014-2020|F3_both": {
+    "trades": 1934,
+    "per_day": 1.06,
+    "stop_pct": 32.0,
+    "exp_r": 0.073,
+    "end_usd": 1854,
+    "max_dd_usd": 140,
+    "low": 990,
+    "years_pos": "6/7"
+  },
+  "2014-2020|F4_both_close_entry": {
+    "trades": 1617,
+    "per_day": 0.89,
+    "stop_pct": 25.2,
+    "exp_r": 0.017,
+    "end_usd": 1319,
+    "max_dd_usd": 172,
+    "low": 867,
+    "years_pos": "4/7"
+  },
+  "2021-2026|BASE": {
+    "trades": 2581,
+    "per_day": 1.68,
+    "stop_pct": 32.7,
+    "exp_r": 0.049,
+    "end_usd": 2960,
+    "max_dd_usd": 360,
+    "low": 964,
+    "years_pos": "5/6"
+  },
+  "2021-2026|F1_no_friday": {
+    "trades": 2069,
+    "per_day": 1.34,
+    "stop_pct": 32.2,
+    "exp_r": 0.041,
+    "end_usd": 2304,
+    "max_dd_usd": 563,
+    "low": 953,
+    "years_pos": "4/6"
+  },
+  "2021-2026|F2_no_counter_move": {
+    "trades": 2089,
+    "per_day": 1.36,
+    "stop_pct": 32.8,
+    "exp_r": 0.066,
+    "end_usd": 3203,
+    "max_dd_usd": 370,
+    "low": 957,
+    "years_pos": "6/6"
+  },
+  "2021-2026|F3_both": {
+    "trades": 1675,
+    "per_day": 1.09,
+    "stop_pct": 32.4,
+    "exp_r": 0.06,
+    "end_usd": 2501,
+    "max_dd_usd": 464,
+    "low": 945,
+    "years_pos": "5/6"
+  },
+  "2021-2026|F4_both_close_entry": {
+    "trades": 1378,
+    "per_day": 0.89,
+    "stop_pct": 25.8,
+    "exp_r": 0.024,
+    "end_usd": 2279,
+    "max_dd_usd": 304,
+    "low": 841,
+    "years_pos": "4/6"
+  },
+  "EURUSD|BASE": {
+    "trades": 3141,
+    "exp_r": -0.012,
+    "t": -0.59
+  },
+  "EURUSD|F1_no_friday": {
+    "trades": 2520,
+    "exp_r": -0.015,
+    "t": -0.66
+  },
+  "EURUSD|F2_no_counter_move": {
+    "trades": 2499,
+    "exp_r": 0.001,
+    "t": 0.05
+  },
+  "EURUSD|F3_both": {
+    "trades": 2022,
+    "exp_r": -0.003,
+    "t": -0.11
+  },
+  "EURUSD|F4_both_close_entry": {
+    "trades": 1890,
+    "exp_r": -0.026,
+    "t": -1.13
+  },
+  "GBPUSD|BASE": {
+    "trades": 3127,
+    "exp_r": 0.03,
+    "t": 1.4
+  },
+  "GBPUSD|F1_no_friday": {
+    "trades": 2506,
+    "exp_r": 0.032,
+    "t": 1.31
+  },
+  "GBPUSD|F2_no_counter_move": {
+    "trades": 2527,
+    "exp_r": 0.041,
+    "t": 1.69
+  },
+  "GBPUSD|F3_both": {
+    "trades": 2027,
+    "exp_r": 0.041,
+    "t": 1.51
+  },
+  "GBPUSD|F4_both_close_entry": {
+    "trades": 2000,
+    "exp_r": -0.044,
+    "t": -1.95
+  }
+}

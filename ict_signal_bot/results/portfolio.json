@@ -1,0 +1,134 @@
+{
+  "2014-2020|P1_gold_jpy|no_brake": {
+    "trades": 2378,
+    "end": 1347,
+    "max_dd": 296,
+    "low": 925,
+    "months_pos_pct": 44.0,
+    "q_pos_pct": 48.8,
+    "worst_month": -72,
+    "best_month": 136,
+    "per_day": 1.35
+  },
+  "2014-2020|P1_gold_jpy|brake": {
+    "trades": 2376,
+    "end": 1337,
+    "max_dd": 306,
+    "low": 916,
+    "months_pos_pct": 44.0,
+    "q_pos_pct": 48.8,
+    "worst_month": -72,
+    "best_month": 136,
+    "per_day": 1.35
+  },
+  "2014-2020|P2_+gbp|no_brake": {
+    "trades": 3745,
+    "end": 1500,
+    "max_dd": 273,
+    "low": 899,
+    "months_pos_pct": 47.6,
+    "q_pos_pct": 51.2,
+    "worst_month": -62,
+    "best_month": 192,
+    "per_day": 2.12
+  },
+  "2014-2020|P2_+gbp|brake": {
+    "trades": 3738,
+    "end": 1487,
+    "max_dd": 285,
+    "low": 898,
+    "months_pos_pct": 47.6,
+    "q_pos_pct": 51.2,
+    "worst_month": -62,
+    "best_month": 192,
+    "per_day": 2.12
+  },
+  "2014-2020|P3_all4|no_brake": {
+    "trades": 5091,
+    "end": 1382,
+    "max_dd": 401,
+    "low": 794,
+    "months_pos_pct": 50.0,
+    "q_pos_pct": 43.9,
+    "worst_month": -74,
+    "best_month": 250,
+    "per_day": 2.89
+  },
+  "2014-2020|P3_all4|brake": {
+    "trades": 5086,
+    "end": 1375,
+    "max_dd": 407,
+    "low": 787,
+    "months_pos_pct": 50.0,
+    "q_pos_pct": 43.9,
+    "worst_month": -74,
+    "best_month": 250,
+    "per_day": 2.88
+  },
+  "2021-2026|P1_gold_jpy|no_brake": {
+    "trades": 1904,
+    "end": 1388,
+    "max_dd": 223,
+    "low": 952,
+    "months_pos_pct": 52.8,
+    "q_pos_pct": 58.6,
+    "worst_month": -87,
+    "best_month": 108,
+    "per_day": 1.26
+  },
+  "2021-2026|P1_gold_jpy|brake": {
+    "trades": 1895,
+    "end": 1384,
+    "max_dd": 200,
+    "low": 952,
+    "months_pos_pct": 52.8,
+    "q_pos_pct": 58.6,
+    "worst_month": -87,
+    "best_month": 108,
+    "per_day": 1.25
+  },
+  "2021-2026|P2_+gbp|no_brake": {
+    "trades": 3063,
+    "end": 1348,
+    "max_dd": 207,
+    "low": 879,
+    "months_pos_pct": 44.4,
+    "q_pos_pct": 58.6,
+    "worst_month": -92,
+    "best_month": 112,
+    "per_day": 2.03
+  },
+  "2021-2026|P2_+gbp|brake": {
+    "trades": 3047,
+    "end": 1333,
+    "max_dd": 214,
+    "low": 892,
+    "months_pos_pct": 44.4,
+    "q_pos_pct": 60.0,
+    "worst_month": -92,
+    "best_month": 112,
+    "per_day": 2.02
+  },
+  "2021-2026|P3_all4|no_brake": {
+    "trades": 4216,
+    "end": 1253,
+    "max_dd": 261,
+    "low": 857,
+    "months_pos_pct": 45.8,
+    "q_pos_pct": 54.3,
+    "worst_month": -103,
+    "best_month": 104,
+    "per_day": 2.79
+  },
+  "2021-2026|P3_all4|brake": {
+    "trades": 4190,
+    "end": 1281,
+    "max_dd": 260,
+    "low": 857,
+    "months_pos_pct": 45.8,
+    "q_pos_pct": 55.7,
+    "worst_month": -92,
+    "best_month": 104,
+    "per_day": 2.77
+  }
+}
